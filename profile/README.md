@@ -56,8 +56,7 @@ NVIDIA Triton Inference Server 기반의 통합 모델 운영 환경을 제공�
 ---
 
 ## 🧱 시스템 아키텍처
-
-![Architecture](/Backend/resource/아키텍처.png)
+<img width="7680" height="4320" alt="Triton inference server (4)" src="https://github.com/user-attachments/assets/5f707f60-f789-46f3-8d53-70edc114b7ff" />
 
 **주요 연동 흐름**
 - Flutter 웹 UI가 FastAPI 백엔드와 REST API 및 SSE로 통신
